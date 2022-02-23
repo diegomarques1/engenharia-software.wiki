@@ -2,13 +2,13 @@
 - Diego Souza Lima Marques - TIA: 32039921
 - Lucas de Camargo Gonçalves - TIA: 32074964
 
-## TG1 - Definição de demanda de desenvolvimento
+# TG1 - Definição de demanda de desenvolvimento
 
 Imagem com o resumo da demanda:
 
 ![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/tg1-canvas.png)
 
-1. O problema ou oportunidade percebida
+## 1. O problema ou oportunidade percebida
 
 Desenvolver um software sempre tem o intuito de facilitar ou melhorar alguma situação ou apresentar alguma comodidade/praticidade, bem como ajudar os envolvidos em tais circunstâncias. Dito isso, nos últimos anos, o tópico de saúde tem aumentado sua relevância na vida de toda a humanidade, seja por meio do desenvolvimento de novas tecnologias na área de biotecnologia, seja por meio de tentativas de acessibilidade para uma população maior. Além disso, em tempos de pandemia, essa preocupação com a própria saúde, seja esta mental ou física, cresceu em termos exponenciais, visto os efeitos da COVID-19 e o aumento de doenças psicológicas (depressão, ansiedade e afins). Tendo isso em mente, para garantir uma menor precarização da saúde e garantir maior acessibilidade espacial, econômica e social para pessoas no país inteiro, o projeto que temos em mente consiste em um aplicativo para consultas online, à distância, com profissionais especializados no âmbito de saúde. A representação que desejamos é um software comercial parecido com os aplicativos ‘HealthTap’ e ‘Omada Health’, que permitem consultas, tratamentos, terapias ou prevenções para doenças, independente de quais sejam. Em um mundo globalizado e conectado, a presença de um mecanismo para garantir segurança no conforto de sua casa, sem empecilhos de distância, faz-se essencial, justificando a demanda de desenvolvimento - bem como o avanço tecnológico na área. 
 
