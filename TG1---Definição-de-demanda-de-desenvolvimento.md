@@ -5,6 +5,7 @@
 ## TG1 - Definição de demanda de desenvolvimento
 
 Imagem com o resumo da demanda:
+
 ![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/tg1-canvas.png)
 
 1. O problema ou oportunidade percebida
