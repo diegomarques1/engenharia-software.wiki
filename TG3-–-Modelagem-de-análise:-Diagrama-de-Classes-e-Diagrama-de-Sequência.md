@@ -15,7 +15,7 @@ Observações:
 
 -> Diagrama de caso de uso: 
 
-![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/TG3%20-%20Diagrama%20de%20caso%20de%20uso.drawio.png)
+![ScreenShot]
 
 Observações:
 
