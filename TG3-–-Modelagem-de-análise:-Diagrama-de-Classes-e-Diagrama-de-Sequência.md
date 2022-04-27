@@ -15,6 +15,13 @@ Observações:
 
 -> Diagrama de caso de uso: 
 
+![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/TG3%20-%20Diagrama%20de%20caso%20de%20uso.drawio.png)
+
+Observações:
+
+- Devido à quantidade de requisitos que colocamos, acabamos não colocando casos de uso muitos específicos, e sim os que fazem mais sentido, visto que a modelagem em questão está no nível de análise.
+- No contexto deste sistema, "consulta" significa qualquer tipo de comunicação estabelecida entre o profissional e o paciente, seja uma sessão de terapia, seja um atendimento via chat, etc.
+
 -> Especificação de caso de uso:
 
 - Caso de uso: 
