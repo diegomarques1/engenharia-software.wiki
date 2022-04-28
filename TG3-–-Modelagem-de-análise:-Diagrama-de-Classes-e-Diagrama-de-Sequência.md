@@ -29,8 +29,9 @@ Observações:
 
 ![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/TG3%20-%20Especifica%C3%A7%C3%A3o%20do%20caso%20de%20uso%20-%20Marcar%20Consulta.png)
 
-Observação
+Observações:
 
 - Não colocamos a parte de login inicial visto que está evidenciado como ponto de inclusão na especificação.
+- Recomendamos abrir a imagem em outra guia e dar zoom manualmente para melhor observação.
 
 -> Diagrama de sequência:
