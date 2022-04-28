@@ -21,6 +21,7 @@ Observações:
 
 - Devido à quantidade de requisitos que colocamos, acabamos não colocando casos de uso muitos específicos, e sim os que fazem mais sentido, visto que a modelagem em questão está no nível de análise.
 - No contexto deste sistema, "consulta" significa qualquer tipo de comunicação estabelecida entre o profissional e o paciente, seja uma sessão de terapia, seja um atendimento via chat, etc.
+- No caso de um paciente marcar uma consulta, o sistema atualiza automaticamente o horário na agenda do profissional. Porém, o profissional também pode fazer essa operação, sinalizando dias em que não estará disponível, horários em que não vai poder atender, desmarcar/reagendar consultas, etc. Por isso, também colocamos um caso de uso 'Atualizar Agenda' para o profissional.
 
 -> Especificação de caso de uso:
 
