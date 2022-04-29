@@ -36,7 +36,7 @@ Observações:
 
 -> Diagrama de sequência:
 
-![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/TG3%20-%20Diagrama%20de%20sequ%C3%AAncia.drawio.png)
+![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/TG3%20-%20Diagrama%20de%20sequ%C3%AAncia%20-%20V2.drawio.png)
 
 Observações:
 
