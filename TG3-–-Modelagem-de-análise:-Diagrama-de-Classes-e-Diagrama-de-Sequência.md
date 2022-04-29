@@ -5,7 +5,7 @@
 
 -> Diagrama de classes:
 
-![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/TG3%20-%20Diagrama%20de%20classes.drawio.png)
+![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/TG3%20-%20Diagrama%20de%20classes%20-%20V2.drawio.png)
 
 Observações:
 
