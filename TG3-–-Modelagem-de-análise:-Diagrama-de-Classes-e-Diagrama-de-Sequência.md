@@ -35,3 +35,11 @@ Observações:
 - Recomendamos abrir a imagem em outra guia e dar zoom manualmente para melhor observação.
 
 -> Diagrama de sequência:
+
+![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/TG3%20-%20Diagrama%20de%20sequ%C3%AAncia.drawio.png)
+
+Observações:
+
+- No fluxo alternativo de "Horário Indisponível", colocamos para o usuário reentrar com um novo horário. Porém, acreditamos que fica subentendido que, ao digitar outro horário, ele volta para antes do fluxo alternativo.
+- De acordo com a especificação, o caso de uso acaba após as informações sobre a consulta serem exibidas ao paciente. No entanto, também adicionamos a confirmação por parte do profissional.
+- Recomendamos abrir a imagem em outra guia e dar zoom manualmente para melhor observação.
