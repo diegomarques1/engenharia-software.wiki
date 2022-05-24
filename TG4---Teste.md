@@ -23,7 +23,7 @@ valor < 1 -- inválido
 
 valor > 12 -- inválido
 
-- As entradas não podem ser menor que 1 ou maior que 12. No entanto, não precisamos testar esses valores, visto que o mês foi obtido por meio do método LocalDate.now(), sendo impossível os ter como entrada. Por isso, não os colocamos nos testes, até porque nem há tratamento no código para tal.
+- As entradas não podem ser menor que 1 ou maior que 12. No entanto, não precisamos testar valores como 0 e 13, visto que o mês foi obtido por meio do método LocalDate.now(), sendo impossível os ter como entrada. Por isso, não os colocamos nos testes, até porque nem há tratamento no código para tal.
 
 Conta: 
 
