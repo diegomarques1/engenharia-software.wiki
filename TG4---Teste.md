@@ -7,11 +7,11 @@
 - Aplicamos análise de valor-limite para um valor constante de medição sem desconto (400) e com desconto (200).
 - Demonstraremos o processo até a chegada da tabela com os testes, que está localizada ao final dessa página da Wiki.
 
-## Análise de valor-limite:
+## Análise de valor-limite
 
 - Lógica utilizada: 
 
-< 1 -- inválido
+valor < 1 -- inválido
 
 1 - 3 -- 1.0 de multiplicadorTarifa
 
@@ -21,7 +21,7 @@
 
 10 - 12 -- 1.0 de multiplicadorTarifa
 
-> 12 -- inválido
+valor > 12 -- inválido
 
 - As entradas não podem ser menor que 1 ou maior que 12. No entanto, não precisamos testar esses valores, visto que o mês foi obtido por meio do método LocalDate.now(), sendo impossível os ter como entrada. Por isso, não os colocamos nos testes, até porque nem há tratamento no código para tal.
 
