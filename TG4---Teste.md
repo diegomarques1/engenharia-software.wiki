@@ -39,5 +39,5 @@ Exemplos:
 
 0.8 * 1.5 * 200 * (1 - 0.1) -> valorFatura = 216
 
-## Tabela final realizada:
+## Tabela final realizada
 ![ScreenShot](https://github.com/diegomarques1/engenharia-software/blob/main/TG4%20-%20Teste%20-%20An%C3%A1lise-de-valor-limite%20-%20v2.png)
